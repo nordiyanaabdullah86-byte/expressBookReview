@@ -1,0 +1,1 @@
+{ echo '$ curl -s http://localhost:5000/'; curl -s http://localhost:5000/; } > getallbooks && cat getallbooks
