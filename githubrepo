@@ -1,0 +1,1 @@
+{ echo '$ curl -s https://api.github.com/repos/nordiyanaabdullah86-byte/expressBookReview | grep -E ''"fork"|"full_name"|parent'' -A 3'; curl -s https://api.github.com/repos/nordiyanaabdullah86-byte/expressBookReview | grep -E '"fork"|"full_name"|parent' -A 3; } > githubrepo && cat githubrepo
