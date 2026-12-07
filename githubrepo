@@ -1,1 +1,9 @@
-{ echo '$ curl -s https://api.github.com/repos/nordiyanaabdullah86-byte/expressBookReview | grep -E ''"fork"|"full_name"|parent'' -A 3'; curl -s https://api.github.com/repos/nordiyanaabdullah86-byte/expressBookReview | grep -E '"fork"|"full_name"|parent' -A 3; } > githubrepo && cat githubrepo
+$ curl -s https://api.github.com/repos/nordiyanaabdullah86-byte/expressBookReview | grep -E '"fork"|"full_name"|parent' -A 3
+  "full_name": "nordiyanaabdullah86-byte/expressBookReview",
+  "private": false,
+  "fork": true,
+  "parent": {
+    "id": 476926787,
+    "node_id": "R_kgDOHG19Qw",
+    "name": "expressBookReview",
+    "full_name": "ibm-developer-skills-network/expressBookReview",
